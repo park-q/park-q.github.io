@@ -30,6 +30,8 @@ shorts-bot is a private automation tool operated by a single individual to uploa
 This tool uses YouTube API Services. By using it you are also subject to the [YouTube Terms of Service](https://www.youtube.com/t/terms) and the [Google Privacy Policy](https://policies.google.com/privacy).
 Access can be revoked at any time at [https://myaccount.google.com/permissions](https://myaccount.google.com/permissions).
 
+Terms of Service: [https://park-q.github.io/shorts-terms/](https://park-q.github.io/shorts-terms/)
+
 ## Contact
 
 boyeon3893@gmail.com
