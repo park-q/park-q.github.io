@@ -15,7 +15,7 @@ shorts-bot is a private automation tool operated by a single individual to uploa
 
 ## Data accessed
 
-- The tool uses the YouTube Data API with the `youtube.upload` scope only, to upload videos to the operator's own channels.
+- The tool uses the YouTube Data API with two scopes: `youtube.upload`, to upload videos to the operator's own channels, and `youtube.readonly`, only to confirm the authorized channel is the operator's own before uploading.
 - It does not read, collect, or store any personal data of YouTube users or viewers.
 - OAuth tokens are stored only as encrypted secrets in the operator's private repository and are never shared with third parties.
 
@@ -34,7 +34,7 @@ boyeon3893@gmail.com
 
 shorts-bot은 운영자 1인이 본인 소유의 YouTube 채널에 영상을 업로드하기 위해 사용하는 비공개 자동화 도구이며, 일반에 제공되지 않습니다.
 
-- YouTube Data API의 `youtube.upload` 권한만 사용하며, 운영자 본인 채널에 영상을 업로드하는 용도로만 사용합니다.
+- YouTube Data API의 `youtube.upload`(본인 채널 업로드)와 `youtube.readonly`(업로드 전 본인 채널인지 확인) 권한만 사용합니다.
 - YouTube 사용자나 시청자의 개인정보를 읽거나 수집·저장하지 않습니다.
 - OAuth 토큰은 운영자의 비공개 저장소에 암호화된 Secret으로만 보관하며 제3자와 공유하지 않습니다.
 - YouTube API 서비스를 사용하므로 [YouTube 서비스 약관](https://www.youtube.com/t/terms)과 [Google 개인정보처리방침](https://policies.google.com/privacy)이 함께 적용됩니다.
